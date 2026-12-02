@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stimulst.ru/sitemap.xml
